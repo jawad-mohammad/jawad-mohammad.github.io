@@ -164,6 +164,11 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 .close:hover{border-color:var(--ink)}
 .pgal{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:28px}
 .pgal figure{margin:0;cursor:zoom-in}
+.vstrip{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:28px 0}
+.vstrip figure{margin:0}
+.vstrip video{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:4px;background:#000;display:block}
+.vstrip figcaption{font-size:12px;margin-top:6px;color:#555}
+@media(max-width:760px){.vstrip{grid-template-columns:repeat(2,1fr)}}
 .pgal video{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:4px;background:#000;display:block}
 .pgal .vid{cursor:default}
 .pgal img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:4px;background:#e4e0d7}
@@ -248,6 +253,12 @@ body.locked{overflow:hidden}
     <div><dt class="mono">Action</dt><dd>Subtractive machining (3-axis CNC milling, CNC turning with G-code), sheet-metal laser cutting, drilling, casting and mechanical assembly, backed by CFD and FEA in ANSYS.</dd></div>
     <div><dt class="mono">Result</dt><dd>Machined turbine blades, injector and engine components, and an integrated 1U CubeSat structure. Select a portfolio for the detail.</dd></div>
   </dl>
+  <div class="vstrip">
+    <figure><video src="videos/cnc-milling.mp4" poster="videos/cnc-milling.jpg" controls muted loop playsinline preload="metadata"></video><figcaption class="mono">CNC milling</figcaption></figure>
+    <figure><video src="videos/cnc-lathe-turning.mp4" poster="videos/cnc-lathe-turning.jpg" controls muted loop playsinline preload="metadata"></video><figcaption class="mono">CNC lathe turning</figcaption></figure>
+    <figure><video src="videos/laser-cutting-1.mp4" poster="videos/laser-cutting-1.jpg" controls muted loop playsinline preload="metadata"></video><figcaption class="mono">Laser cutting</figcaption></figure>
+    <figure><video src="videos/rde-injector-spray.mp4" poster="videos/rde-injector-spray.jpg" controls muted loop playsinline preload="metadata"></video><figcaption class="mono">Injector cold-flow spray test</figcaption></figure>
+  </div>
   <div class="feats">
     <button type="button" class="feat" data-p="cncport"><span class="ph"><img src="images/cnc-lathe-gcode.jpg" alt="" style="object-position:50% 35%"></span><span class="fm"><span class="mono">Workshop</span><b>CNC portfolio</b><span>CNC milling, lathe work, laser cutting and assembly</span></span></button>
     <button type="button" class="feat" data-p="anaport"><span class="ph"><img src="images/aero-gas-pathlines.jpg" alt=""></span><span class="fm"><span class="mono">Workshop</span><b>Analysis portfolio</b><span>CFD, FEA, meshing and testing</span></span></button>
